@@ -19,3 +19,4 @@ Sandbox para logros de GitHub
 - Pair Extraordinaire 4
 - Pair Extraordinaire 5
 - Pair Extraordinaire 6
+- Pair Extraordinaire 7
