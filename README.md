@@ -13,3 +13,4 @@ Sandbox para logros de GitHub
 - Pull Shark 8
 - Pull Shark 9
 - Pull Shark 10
+- Pair Extraordinaire 1
